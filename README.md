@@ -1,46 +1,44 @@
-<h1 align="center">Hi there 👋, I'm Zhi Kang!</h1>
-<h3 align="center">Aspiring Software Developer based in BC, CA</h3> <p align="center">
-  I'm passionate about building full-stack development and continuously learning new technologies. <br />
-  Eager to apply my foundational skills and grow within a challenging and collaborative environment. <br />
-  Currently seeking internships / project collaborations.
-</p>
+# Hi, I'm Zhi Kang
 
----
+**Business operations, process improvement and business analysis** | British Columbia, Canada
 
-### 🛠️ Skills & Technologies
+I spent four years in e-commerce operations at JD.com and Dewu (POIZON), redesigning service workflows and turning operational problems into requirements. I have been adding the technical side through a Post-Baccalaureate Diploma in Computer and Information Systems at Douglas College.
 
-* **Programming Languages:**
-    ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-    ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-    ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-    ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-    ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=MicrosoftSQLServer&logoColor=white)
-* **Web Frontend:**
-    ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-    ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-* **Databases:**
-    * Experience with relational database concepts and SQL.
-    * ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-* **Cloud Platforms:**
-    ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-* **Tools & Version Control:**
-    ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-    ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-* **Methodologies & Certifications:**
-    * PMP (Project Management Professional) 
-    * LSS (Lean Six Sigma) - *Belt Level (Specify level)*
+I am looking for roles in business operations, process improvement, business analysis and implementation across Canada.
 
----
+## Featured project
 
-### 📫 Get In Touch
+### [Customer Support Operations Improvement](https://github.com/10000Katherine/customer-operations-improvement)
 
-Let's connect! Feel free to reach out.
+An independent business analysis case study using 4,000 simulated support tickets.
 
-<p align="left">
-  <a href="https://linkedin.com/in/zhi-kathrine" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:zhiKatherine012@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+- Found that two support queues accounted for 65.3% of SLA breaches, using Power BI and SQL
+- Proposed a 12-week DMAIC improvement plan with KPI monitoring and escalation workflows
+- Documented the requirements: BRD, 3 epics, 6 user stories and a traceability matrix
+
+## Other projects
+
+| Project | What it is | My part |
+|---|---|---|
+| [Theseus](https://github.com/10000Katherine/theseus-weekly-review) | AI-assisted weekly review app (FastAPI, React, SQLite) | Two-person capstone; goal, weekly-plan and time-log APIs |
+| [LocalGuide Connect](https://github.com/10000Katherine/LocalGuide_Software-Engineering) | Tour guide booking platform (Spring Boot, Vue, MySQL) | Backend lead in a four-person Scrum team |
+| [NutriPal](https://github.com/10000Katherine/NutriPal-Android-App) | Android nutrition app (Java) | Solo project |
+| [TCF Seat Monitor](https://github.com/10000Katherine/TCF-seat-monitor) | Exam seat checker with email alerts (Python) | Solo project |
+
+## Skills
+
+- **Analysis and reporting:** SQL, Power BI, Excel
+- **Business analysis:** requirements, BRDs, user stories, process mapping, Jira, Confluence
+- **Workflow automation (coursework):** Power Apps, Power Automate, Dataverse, SharePoint
+- **Development:** Python, Java, JavaScript, Git
+- **Languages:** English, French (TCF Canada B2), Mandarin
+
+## Certifications and training
+
+- Project Management Professional (PMP)
+- IBM Full Stack Software Developer Professional Certificate
+- Lean Six Sigma Black Belt training
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/zhi-kathrine) | [Email](mailto:zhiKatherine012@gmail.com)
